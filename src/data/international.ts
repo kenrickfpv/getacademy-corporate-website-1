@@ -90,7 +90,7 @@ export const stories: Story[] = [
     region: 'United Kingdom · India',
     title: 'Birmingham City University MoU and HERO Cycles India',
     summary:
-      'A tripartite Memorandum of Understanding (MoU) was signed between GET Academy, MBCIE (represented by Dr. Prem Kumar, Executive Director), and Dr. Vijay Venkatesan of Birmingham City University, United Kingdom. This foundational engagement established a global academic bridge in both the university and startup spaces.',
+      'A tripartite Memorandum of Understanding (MoU) was established with MBCIE, represented by Dr. Prem Kumar, Executive Director, and Dr. Vijay Venkatesan of Birmingham City University, United Kingdom. The engagement, involving our executive leadership, helped establish international connections across the academic and startup ecosystems.',
     details: [
       'Korporatly Group COO, Mr. Ganesh, was also honoured as the esteemed guest of HERO Cycles India, hosted by Mr. Rai, the Senior Vice Chairman.',
     ],
