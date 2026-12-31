@@ -14,7 +14,7 @@ const {
 } = Astro.props;
 
 // Canonical URL resolution with production origin https://korporatlygroup.com
-const canonicalOrigin = 'https://korporatlygroup.com';
+const canonicalOrigin = 'https://www.korporatlygroup.com';
 let normalizedPath = Astro.url.pathname.replace(/\/index\.html$/, '');
 if (normalizedPath !== '/' && normalizedPath.endsWith('/')) {
   normalizedPath = normalizedPath.slice(0, -1);
@@ -43,9 +43,11 @@ const canonicalURL = `${canonicalOrigin}${normalizedPath}`;
     <!-- SEO Meta Tags -->
     <title>{title.includes('Korporatly Group') ? title : `${title} | Korporatly Group`}</title>
     <meta name="description" content={description} />
+    <meta name="google-site-verification" content="UkME6sN5dVMjxnBpxjRj20jsVpt3eLPdmL5f0g8kK1Y" />
     <meta property="og:title" content={title.includes('Korporatly Group') ? title : `${title} | Korporatly Group`} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content="/assets/brand/korporatly-og.png" />
+    <meta property="og:image" content={`${canonicalOrigin}/assets/brand/korporatly-og.png`} />
+    <meta property="og:url" content={canonicalURL} />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#1A2E26" />
